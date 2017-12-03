@@ -2,8 +2,9 @@ Follow this short step by step guide to print the cards.
 
 1 - Download the version you want to print (French or English)
 
-    - French : 
-    - English : 
+    - [French Version](https://github.com/certmichelin/CERT-The-Card-Game/blob/master/Cards/Full_English_Version.zip)
+    - English : https://github.com/certmichelin/CERT-The-Card-Game/blob/master/Cards/Full_English_Version.zip
+
 
 2- Go to http://www.makeplayingcards.com and create an account.
 
